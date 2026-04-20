@@ -1,0 +1,1 @@
+﻿alter table dbo.food add constraint  fk foreign key(Uid) references dbo.Login(Uid);
